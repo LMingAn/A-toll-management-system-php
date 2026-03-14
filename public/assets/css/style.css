@@ -1,0 +1,59 @@
+/* 基本页面样式 */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* 导航栏样式 */
+header nav ul {
+    background-color: #333;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    text-align: center;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+}
+
+header nav ul li a:hover {
+    background-color: #575757;
+}
+
+/* 功能介绍样式 */
+.intro {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+.features ul {
+    list-style: none;
+    padding: 0;
+}
+
+.features ul li {
+    margin: 10px 0;
+}
+
+.features ul li a {
+    color: #333;
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+.features ul li a:hover {
+    color: #007bff;
+}
